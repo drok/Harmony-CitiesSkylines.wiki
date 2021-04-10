@@ -12,7 +12,7 @@ The branch is optional. If specified, only releases on that specific branch will
 
 ## Namespace.Type
 
-This form of URI is only valid for the conflicts list, whereby mods identified by the namespace/type of the `IUserMod` type are marked as incompatible:
+This form of URI is only valid for the **conflicts** list, whereby mods identified by the namespace/type of the `IUserMod` type are marked as incompatible:
 
 * `app:///IncompatibleNamespace.IncompatibleMod`
 
