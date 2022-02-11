@@ -53,3 +53,7 @@ About 15 minutes after the item was removed, Steam user "PYRO" wrote a comment o
 I'm attaching below the two files that comprise the mod, to dispel the FUD that the modder clique hosted at boformer's discord server have been spreading. You can analyze them however you wish. The source code will be posted briefly.
 
 [UpdatesFromGitHub-Release.zip](https://github.com/drok/Harmony-CitiesSkylines/files/8045862/UpdatesFromGitHub-Release.zip)
+
+This mod can be installed locally and it will update Harmony (redesigned) by downloading the latest from [Releases](https://github.com/drok/Harmony-CitiesSkylines/releases) but it does not contain the auto-update feature, nor is it able to update my other mods.
+
+I'd suggest rather than installing this, wait for a proper release of this mod.
