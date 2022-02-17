@@ -6,6 +6,7 @@ I am currently working on building in the self-update functionality, so that end
 
 For a detailed account of the events surrounding this mod so far, read on.
 
+Update: A proper "[Update from GitHub](https://github.com/drok/Harmony-CitiesSkylines/releases/tag/v1.0.2)" mod is now available.
 ### The events to date.
 Originally, on Feb 9 @ 4:35am (yes, I'm working long hours on CSL-related software) I published to the Steam Workshop the initial version of the "Update from GitHub" mod. This was nothing more than a basic mod using the "Harmony (Redesigned)" pre-release API.
 
